@@ -6,38 +6,33 @@
 <meta name="theme-color" content="#f8e5eb">
 <title>Berry Lottery ♡ 莓果抽獎所</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;600;700;800;900&family=Cormorant+Garamond:wght@500;600;700&family=DM+Mono:wght@400;500&family=Nunito:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;600;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Mono:wght@400;500&family=Noto+Serif+TC:wght@400;500;600;700&display=swap');
 :root{--cream:#fffaf7;--pink:#f8dfe7;--pink2:#efb5c7;--rose:#cf6685;--berry:#a83d60;--cran:#782b49;--ink:#593b47;--muted:#987985;--line:#efd5de;--white:#fff;--shadow:0 16px 45px #8f49601a}
-*{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:'Nunito','Noto Sans TC',sans-serif;background:radial-gradient(circle at 8% 8%,#fff 0 2px,transparent 3px),linear-gradient(135deg,#fff9f7,#fbeaf0 55%,#f7e0e9);background-size:34px 34px,auto;min-height:100vh}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:'Noto Serif TC',serif;background:radial-gradient(circle at 8% 8%,#fff 0 2px,transparent 3px),linear-gradient(135deg,#fff9f7,#fbeaf0 55%,#f7e0e9);background-size:34px 34px,auto;min-height:100vh}
 button,input,textarea,select{font:inherit}button{cursor:pointer;border:0}
 .wrap{max-width:1120px;margin:auto;padding:28px 22px 55px}
 .topline{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--muted);font:11px 'DM Mono',monospace;letter-spacing:.15em;text-transform:uppercase}
 .brand{display:flex;align-items:center;gap:8px}.brand-mark{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid var(--line);box-shadow:0 3px 10px #a83d6012}
 .hero{text-align:center;padding:42px 10px 30px;position:relative}.eyebrow{font:11px 'DM Mono',monospace;letter-spacing:.22em;color:var(--rose)}
-h1{font-family:'Bodoni Moda',serif;font-size:clamp(38px,7vw,70px);line-height:1.12;margin:12px 0 10px;color:var(--berry);font-weight:800;letter-spacing:-.035em} 
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(38px,7vw,70px);line-height:1.12;margin:12px 0 10px;color:var(--berry);font-weight:800;letter-spacing:-.035em} 
 h1 span{color:inherit}.subtitle{display:none}
 .hero-deco{font-size:23px;letter-spacing:15px;margin-top:18px;filter:drop-shadow(0 3px 3px #b65a7420)}
 .layout{display:grid;grid-template-columns:1fr 1.15fr;gap:18px;align-items:start}
 .panel{background:#fffdfbdf;border:1px solid #edcfda;border-radius:24px;padding:22px;box-shadow:var(--shadow);backdrop-filter:blur(8px)}
-.panel-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.panel h2{font-size:16px;margin:0;font-weight:900;letter-spacing:.02em}.kicker{font:10px 'DM Mono',monospace;color:#bd8194;letter-spacing:.15em}
-.field-label{display:block;font-size:12px;font-weight:800;color:#8d6473;margin:14px 0 7px}
+.panel-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.panel h2{font-family:'Noto Serif TC',serif;font-size:16px;margin:0;font-weight:600;letter-spacing:.04em}.kicker{font:10px 'DM Mono',monospace;color:#bd8194;letter-spacing:.15em}
+.field-label{display:block;font-family:'Noto Serif TC',serif;font-size:12px;font-weight:600;color:#8d6473;margin:14px 0 7px;letter-spacing:.03em}
 textarea,input,select{width:100%;border:1px solid var(--line);border-radius:13px;background:#fffaf9;color:var(--ink);padding:12px 13px;outline:none;transition:.2s}
 textarea:focus,input:focus,select:focus{border-color:var(--rose);box-shadow:0 0 0 3px #efb5c733}
 textarea{resize:vertical;min-height:180px;line-height:1.75;font-size:13px}
 .hint{font-size:11px;color:#b08b98;margin-top:7px;line-height:1.6}
-.prize-list{display:flex;flex-direction:column;gap:9px}.prize-row{display:grid;grid-template-columns:minmax(0,1fr) 76px 34px;gap:7px;align-items:center}.prize-row input{padding:10px 11px;font-size:13px}.prize-row .qty{text-align:center}.icon-btn{height:36px;border-radius:11px;background:#f9e8ee;color:var(--berry);font-size:18px}.add-btn{margin-top:10px;background:#fff4f7;border:1px dashed #dfa8ba;color:var(--berry);padding:10px 13px;border-radius:12px;font-size:12px;font-weight:800;width:100%}
-.stats{display:flex;gap:9px;margin-top:13px}.stat{background:#fff5f7;border-radius:13px;padding:10px 12px;flex:1}.stat strong{display:block;color:var(--berry);font-size:19px}.stat span{font-size:10px;color:#a57c8a}
-.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}.btn{padding:12px 17px;border-radius:13px;font-size:12px;font-weight:900;letter-spacing:.03em;transition:transform .15s,filter .15s}.btn:hover{transform:translateY(-2px);filter:brightness(1.03)}.btn-primary{background:linear-gradient(135deg,#d97594,#a83d60);color:white;box-shadow:0 7px 16px #a83d6030;flex:1}.btn-soft{background:#f9e8ee;color:var(--berry)}.btn-ghost{background:transparent;color:#a47d8a;border:1px solid var(--line)}
+.prize-list{display:flex;flex-direction:column;gap:9px}.prize-row{display:grid;grid-template-columns:minmax(0,1fr) 76px 34px;gap:7px;align-items:center}.prize-row input{padding:10px 11px;font-size:13px}.prize-row .qty{text-align:center}.icon-btn{height:36px;border-radius:11px;background:#f9e8ee;color:var(--berry);font-size:18px}.add-btn{font-family:'Noto Serif TC',serif;margin-top:10px;background:#fff4f7;border:1px dashed #dfa8ba;color:var(--berry);padding:10px 13px;border-radius:12px;font-size:12px;font-weight:600;width:100%;letter-spacing:.04em}
+.stats{display:flex;gap:9px;margin-top:13px}.stat{background:#fff5f7;border-radius:13px;padding:10px 12px;flex:1}.stat strong{display:block;color:var(--berry);font-size:19px;font-weight:600}.stat span{font-size:10px;color:#a57c8a}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}.btn{font-family:'Noto Serif TC',serif;padding:12px 17px;border-radius:13px;font-size:12px;font-weight:600;letter-spacing:.06em;transition:transform .15s,filter .15s}.btn:hover{transform:translateY(-2px);filter:brightness(1.03)}.btn-primary{background:linear-gradient(135deg,#d97594,#a83d60);color:white;box-shadow:0 7px 16px #a83d6030;flex:1}.btn-soft{background:#f9e8ee;color:var(--berry)}.btn-ghost{background:transparent;color:#a47d8a;border:1px solid var(--line)}
 .result-panel{margin-top:18px}.result-empty{text-align:center;padding:36px 10px;color:#b18b98}.empty-berry{font-size:35px;margin-bottom:10px}.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
-.winner-card{background:linear-gradient(145deg,#fff8fa,#fbe8ef);border:1px solid #f0cbd8;border-radius:17px;padding:15px;position:relative;overflow:hidden;animation:pop .45s both}.winner-card:after{content:'♡';position:absolute;right:10px;bottom:-16px;font-size:60px;color:#eab8c8;opacity:.25}.winner-prize{font-size:11px;color:#b66c85;font-weight:900;letter-spacing:.08em}.winner-name{font-size:21px;font-weight:900;color:var(--cran);margin:7px 0 2px;overflow-wrap:anywhere}.winner-no{font:10px 'DM Mono';color:#b18b98}
+.winner-card{background:linear-gradient(145deg,#fff8fa,#fbe8ef);border:1px solid #f0cbd8;border-radius:17px;padding:15px;position:relative;overflow:hidden;animation:pop .45s both}.winner-card:after{content:'♡';position:absolute;right:10px;bottom:-16px;font-size:60px;color:#eab8c8;opacity:.25}.winner-prize{font-size:11px;color:#b66c85;font-weight:900;letter-spacing:.08em}.winner-name{font-family:'Noto Serif TC',serif;font-size:21px;font-weight:600;color:var(--cran);margin:7px 0 2px;overflow-wrap:anywhere}.winner-no{font:10px 'DM Mono';color:#b18b98}
 @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
 .footer{text-align:center;margin-top:25px;color:#b38d9b;font:10px 'DM Mono',monospace;letter-spacing:.13em}
-.modal{position:fixed;inset:0;background:#492536a8;display:none;place-items:center;padding:12px;z-index:5}.modal.show{display:grid}
-.modal-box{background:#fff9fb;border:2px solid #f0cbd8;width:min(94vw,520px);height:clamp(390px,112vw,490px);max-height:82vh;text-align:center;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:78px 13% 72px;clip-path:polygon(50% 96%,43% 89%,25% 73%,10% 58%,3% 43%,3% 29%,9% 17%,20% 10%,32% 11%,42% 18%,50% 28%,58% 18%,68% 11%,80% 10%,91% 17%,97% 29%,97% 43%,90% 58%,75% 73%,57% 89%);filter:drop-shadow(0 18px 28px #3d152b55);overflow:visible}
-.modal-decor{font-size:18px;line-height:1.2;margin:0 0 2px}
-.modal-box h2{font-family:'Cormorant Garamond',serif;color:var(--cran);font-size:clamp(19px,5.2vw,26px);font-weight:600;letter-spacing:.01em;line-height:1.15;white-space:nowrap;margin:0}
-.rolling{font-size:clamp(25px,6vw,42px);font-weight:900;color:var(--berry);padding:16px 3px;min-height:100px;width:100%;display:grid;place-items:center;overflow-wrap:anywhere}
-.modal-note{font-size:12px;color:#aa8290}.confetti{position:fixed;top:-20px;z-index:8;pointer-events:none;animation:fall linear forwards;font-size:18px}@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:.2}}
+.modal{position:fixed;inset:0;background:#492536a8;display:none;place-items:center;padding:20px;z-index:5}.modal.show{display:grid}.modal-box{background:#fff9fa;border:1px solid #f2cbd8;border-radius:26px;padding:30px;max-width:540px;width:100%;text-align:center;box-shadow:0 25px 80px #3d152b55;position:relative;overflow:hidden}.modal-box h2{font-family:'Cormorant Garamond',serif;color:var(--cran);font-size:clamp(18px,5.2vw,27px);font-weight:600;letter-spacing:.01em;white-space:nowrap;line-height:1.2;margin:7px 0}.modal-decor{font-size:20px;line-height:1.2;margin-bottom:5px}@media(max-width:420px){.modal-box h2{font-size:clamp(17px,5vw,21px)}.modal-decor{font-size:17px}}.rolling{font-family:'Noto Serif TC',serif;font-size:clamp(25px,6vw,42px);font-weight:600;color:var(--berry);padding:25px 5px;min-height:100px;display:grid;place-items:center}.modal-note{font-size:12px;color:#aa8290}.confetti{position:fixed;top:-20px;z-index:8;pointer-events:none;animation:fall linear forwards;font-size:18px}@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:.2}}
 .toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;background:#633449;color:white;padding:11px 17px;border-radius:30px;font-size:12px;transition:.25s;z-index:12;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:760px){.wrap{padding:18px 13px 40px}.hero{padding:32px 5px 25px}.layout{grid-template-columns:1fr}.panel{padding:18px}.topline{font-size:9px}.prize-row{grid-template-columns:minmax(0,1fr) 65px 34px}}
 </style>
@@ -159,8 +154,8 @@ async function draw(){
   winners=picked;save();showResults();$('#rollingName').textContent='抽獎完成！♡';$('#rollingNote').textContent=`恭喜 ${winners.length} 位幸運得主！`;
   confetti();await wait(1250);modal.classList.remove('show');
   isDrawing=false;$('#drawBtn').disabled=false;$('#drawBtn').textContent='🍓 再抽一次！';
-  await wait(220);
-  $('#results').scrollIntoView({behavior:'smooth',block:'center'});
+  await wait(260);
+  document.querySelector('.result-panel').scrollIntoView({behavior:'smooth',block:'start'});
 }
 function exportCSV(){
   if(!winners.length)return;
