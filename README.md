@@ -1,6 +1,6 @@
 # Berry Lottery ♡ 莓果抽獎所
 
-一個粉色莓果系、Coquette 字體風格、可直接部署到 GitHub Pages 的抽獎小工具。
+一個粉色莓果系、可直接部署到 GitHub Pages 的抽獎小工具。
 
 ## 功能
 - 每行一位參加者，支援直接貼上名單
