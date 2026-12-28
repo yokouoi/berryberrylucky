@@ -1,0 +1,101 @@
+ :root{
+  --cream:#fffaf7;--paper:#fffdfb;--pink:#f8e8ed;--pink2:#f0cbd6;--rose:#d99aac;
+  --berry:#a83d5c;--berry-dark:#783047;--wine:#64263d;--muted:#a77d89;--line:#ecd5dc;
+  --shadow:0 18px 50px rgba(126,57,79,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f7edf0;color:var(--berry-dark);font-family:"Nunito",sans-serif;font-size:14px}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#c78b9d .65px,transparent .65px);background-size:8px 8px;z-index:-1}
+button,textarea,input{font:inherit}
+button{cursor:pointer}
+.page-shell{width:min(100%,760px);margin:0 auto;padding:0 17px 35px}
+.hero{text-align:center;padding:28px 8px 26px;position:relative}
+.topline{display:flex;justify-content:space-between;color:#bd8c9b;font-size:8px;letter-spacing:1.5px;font-weight:800}
+.hero-bow{font-family:serif;font-size:43px;color:var(--berry);line-height:1.2;margin:17px 0 4px;text-shadow:2px 3px 0 #f2d3dc}
+.eyebrow{font-size:9px;letter-spacing:2.2px;font-weight:800;color:#bd8797;margin:0 0 8px}
+h1,h2,p{margin-top:0}
+h1{font:clamp(39px,9vw,66px)/.98 "DM Serif Display",serif;color:var(--berry-dark);margin:0;letter-spacing:-1.7px}
+h1 em{font-weight:400;color:var(--berry);font-style:italic}
+h1 span{font:26px "Nunito";vertical-align:top;color:#cb8298}
+.hero-sub{font-size:12px;letter-spacing:1px;color:#a77d89;margin:13px 0 17px}
+.hero-rule{display:flex;align-items:center;justify-content:center;gap:12px;color:#c68b9c;font-size:11px}
+.hero-rule i{width:100px;height:1px;background:linear-gradient(90deg,transparent,#d8aab7,transparent)}
+.panel{background:rgba(255,253,251,.93);border:1px solid #f0dce2;border-radius:19px;padding:20px 18px;margin:15px 0;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.panel:after{content:"";position:absolute;inset:5px;border:1px dashed rgba(210,160,174,.28);border-radius:14px;pointer-events:none}
+.section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px;position:relative;z-index:1}
+.section-heading h2,.draw-stage h2{font:25px/1.1 "DM Serif Display",serif;color:var(--berry-dark);margin:0}
+.section-heading h2 span{font:16px "Nunito";color:#c98197}
+.section-note{font-size:10px;color:#b28b96;text-align:right}
+.tiny-stamp{width:48px;height:48px;border:1px solid #dbaebb;border-radius:50%;display:grid;place-content:center;text-align:center;font:700 7px/1.3 "Nunito";letter-spacing:1px;color:#b56b82;transform:rotate(9deg);flex:none}
+.field-label{display:block;font-size:11px;font-weight:800;color:#936071;margin:0 0 7px;position:relative;z-index:1}
+textarea{width:100%;resize:vertical;min-height:120px;border:1px solid #ecd6dd;background:#fffaf9;border-radius:12px;padding:13px;color:#784154;line-height:1.8;outline:none;position:relative;z-index:1}
+textarea:focus,input:focus{border-color:#d393a6;box-shadow:0 0 0 3px #f8e8ed}
+textarea::placeholder,input::placeholder{color:#c9aab3}
+.field-foot{display:flex;justify-content:space-between;gap:8px;color:#b28b96;font-size:10px;margin:7px 2px 12px;position:relative;z-index:1}
+.inline-actions{display:flex;align-items:center;gap:13px;position:relative;z-index:1}
+.button{border:0;border-radius:999px;padding:11px 18px;font-weight:800;font-size:12px;letter-spacing:.4px;transition:transform .2s,box-shadow .2s}
+.button:active{transform:scale(.97)}
+.button-primary{background:linear-gradient(135deg,#b34e6b,#8d304f);color:white;box-shadow:0 7px 17px rgba(142,48,79,.2)}
+.button-primary:hover{box-shadow:0 10px 22px rgba(142,48,79,.28);transform:translateY(-1px)}
+.button-soft{background:#f8e9ed;color:#9a536b;border:1px solid #efd3dc}
+.text-button{border:0;background:transparent;color:#b17c8d;text-decoration:underline;text-underline-offset:3px;font-size:11px;padding:8px}
+.prize-list{display:grid;gap:10px;position:relative;z-index:1}
+.prize-card{background:#fff9f8;border:1px solid #efdce1;border-radius:13px;padding:12px;display:grid;grid-template-columns:1fr 82px 28px;gap:9px;align-items:end}
+.prize-card label{display:block;font-size:9px;color:#b18794;font-weight:800;letter-spacing:.7px;margin:0 0 5px}
+.prize-card input{width:100%;height:37px;border:1px solid #edd9df;border-radius:8px;background:#fffdfc;padding:0 10px;color:#784154;outline:none;min-width:0}
+.remove-prize{height:34px;width:28px;border:0;background:transparent;color:#c28b9b;font-size:19px}
+.add-prize{width:100%;margin-top:12px;border:1px dashed #dcaebb;border-radius:11px;background:#fff9fa;color:#a65c73;padding:12px;font-weight:800;font-size:12px;position:relative;z-index:1}
+.add-prize span{font-size:17px;margin-right:5px}
+.draw-stage{margin:17px 0;padding:29px 18px 25px;text-align:center;border-radius:22px;border:1px solid #eacbd5;background:linear-gradient(145deg,#f9e9ee,#f4dce4 55%,#f9edf0);position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.draw-stage:before,.draw-stage:after{content:"";position:absolute;width:190px;height:190px;border:1px solid rgba(255,255,255,.55);border-radius:50%;top:-120px;left:-70px}
+.draw-stage:after{left:auto;right:-100px;top:auto;bottom:-140px}
+.draw-stage h2{font-size:27px}
+.stage-copy{color:#a57988;font-size:11px;margin:9px 0 0}
+.stage-sparkle{position:absolute;color:#fff;font-size:24px;opacity:.85}.sparkle-a{left:10%;top:22%}.sparkle-b{right:11%;top:33%}
+.envelope-wrap{height:190px;display:grid;place-items:center;perspective:800px;position:relative}
+.envelope-shadow{position:absolute;width:210px;height:20px;background:rgba(126,54,77,.13);filter:blur(10px);border-radius:50%;bottom:19px}
+.envelope{width:210px;height:135px;position:relative;filter:drop-shadow(0 8px 8px rgba(124,54,77,.12));transition:transform .6s}
+.env-back{position:absolute;inset:0;background:#f7dce4;border-radius:8px}
+.letter{position:absolute;z-index:1;left:17px;right:17px;top:8px;height:110px;background:#fffaf7;border:1px solid #e9cbd4;display:grid;place-content:center;gap:4px;color:#a44b67;font:10px/1.4 "DM Serif Display",serif;letter-spacing:1px;transition:transform .8s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 0 3px #fffaf7}
+.letter b{text-align:center;font:18px "Nunito";color:#c87e95}
+.env-front{position:absolute;inset:0;z-index:3;background:linear-gradient(145deg,#f4cbd7,#eebdcd);clip-path:polygon(0 0,50% 57%,100% 0,100% 100%,0 100%);border-radius:8px}
+.env-flap{position:absolute;z-index:4;inset:0;background:#f9e5eb;clip-path:polygon(0 0,100% 0,50% 61%);transform-origin:top;transition:transform .75s;backface-visibility:hidden}
+.lace{position:absolute;z-index:5;left:7px;right:7px;height:8px;opacity:.95;background:radial-gradient(circle at 4px 4px,#fffaf7 3px,transparent 3.5px) 0 0/9px 8px repeat-x}
+.lace-top{top:7px}.lace-bottom{bottom:7px}
+.wax-seal{position:absolute;z-index:6;left:50%;top:57%;transform:translate(-50%,-50%);width:29px;height:29px;border-radius:50%;background:#a83d5c;color:#fbeaf0;display:grid;place-items:center;border:2px solid #d88fa5;box-shadow:0 2px 5px #b8798c;font-size:14px}
+.env-bow{position:absolute;z-index:7;left:50%;top:-15px;transform:translateX(-50%);font:28px serif;color:#a83d5c;text-shadow:1px 2px #f7cbd8}
+.envelope.open .env-flap{transform:rotateX(180deg);z-index:0}
+.envelope.open .letter{transform:translateY(-70px);transition-delay:.35s}
+.envelope.open .wax-seal{opacity:0;transition:opacity .2s}
+.draw-button{min-width:220px;padding:14px 22px;position:relative;z-index:2}
+.draw-hint{font-size:9px;color:#b17e8e;margin:11px 0 0}
+.results-panel{animation:rise .65s both}
+.hidden{display:none!important}
+.result-stamp{background:#fff7f8}
+.results-list{display:grid;gap:12px;position:relative;z-index:1}
+.result-card{border:1px solid #edd3dc;background:linear-gradient(120deg,#fffaf9,#fff4f6);border-radius:13px;padding:13px}
+.result-title{font:18px "DM Serif Display",serif;color:#93435d;margin-bottom:9px}
+.winner-list{display:flex;flex-wrap:wrap;gap:7px}
+.winner-chip{background:#f6e2e8;border:1px solid #edcbd6;border-radius:999px;padding:7px 11px;color:#843b55;font-size:11px;font-weight:800;animation:pop .35s both}
+.result-actions{display:flex;gap:9px;margin-top:17px;position:relative;z-index:1}
+.result-actions .button{flex:1}
+.result-foot{text-align:center;color:#b17d8d;font-size:10px;margin:16px 0 0;position:relative;z-index:1}
+.history-list{position:relative;z-index:1}
+.history-item{padding:11px 0;border-top:1px solid #f0dfe4}
+.history-date{font-size:9px;color:#b28b96;margin-bottom:6px}
+.history-summary{font-size:11px;color:#8d5367;line-height:1.7}
+.empty-state{font-size:11px;color:#bd9aa4;text-align:center;padding:12px 0}
+footer{text-align:center;padding:18px 0 8px;color:#b27d8e}
+.footer-flourish{font:25px serif;color:#c47d94;margin-bottom:8px}
+footer p{font-size:8px;letter-spacing:2px;font-weight:800;margin:0 0 5px}
+footer small{font-size:9px;color:#c09aa5}
+.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,20px);background:#783047;color:#fff7f8;padding:11px 17px;border-radius:99px;font-size:11px;opacity:0;pointer-events:none;transition:.25s;z-index:20;box-shadow:0 8px 20px #6b304333;white-space:nowrap;max-width:90vw}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.confetti-layer{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:15}
+.confetti{position:absolute;top:-20px;font-size:17px;animation:fall 2.6s ease-in forwards}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(600deg);opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+@media(min-width:650px){.page-shell{padding:0 28px 45px}.hero{padding-top:38px}.panel{padding:24px 25px}.draw-stage{padding:35px}.prize-card{grid-template-columns:1fr 100px 32px}}
+@media(max-width:390px){.page-shell{padding-inline:11px}.panel{padding:17px 13px}.topline{font-size:7px}.prize-card{grid-template-columns:1fr 70px 24px;gap:6px}.result-actions{flex-direction:column}.field-foot{font-size:9px}}
